@@ -16,25 +16,65 @@ Introduce los conceptos básicos de diseño y dibujo en 2D y 3D. Se hace énfasi
 
 ![](img/20190805_113000.png)
 
-Posteriormente se enseñan habilidades de trabajo con herramientas de diseño 3D basadas en software libre, con el objetivo de diseñar las partes de un robot de referencia. Se motiva la creatividad indicando modificaciones al robot de base.
+Posteriormente se enseñan habilidades de trabajo con herramientas de diseño 3D basadas en software libre, con el objetivo de diseñar las partes de un robot de referencia.
+
+![](img/20190701_122142.jpg)
+
+Se motiva la creatividad indicando modificaciones al robot de base.
+
+![](img/20190701_114959.jpg)
 
 ### Fabricación Digital (2 clases): 
 Se necesitan los conceptos de diseño para comenzar esta materia, donde se muestra el principio de la fabricación digital.
 
+![](img/20190702_110443.jpg)
+
 Se introducen los conceptos de fabricación digital, procesos de impresión, tipos de impresoras y aplicaciones. Se utilizan impresoras para imprimir los diseños hechos por los estudiantes en el módulo previo.
+
+![](img/20190702_121519.jpg)
+
+![](img/20190702_122106.jpg)
+
+![](img/20190702_110450.jpg)
+
+![](img/20190702_105035.jpg)
 
 ### Electrónica (3 clases):
 El módulo comienza con una reseña breve de la historia de la electrónica hasta el surgimiento del microprocesador.
 
-Se explica de manera didáctica la diferencia entre electrónica analógica y digital. Los componentes electrónicos se clasifican según su función y se desarrollan habilidades para su identificación y uso. Se realiza por equipos y desde cero un proyecto. Para que sea más divertido, se limita el tiempo para que acaben varias tareas. Los equipos acumulan mayor cantidad de puntos según calidad de diseño y agilidad.
+![](img/20190704_112532.jpg)
+
+Se explica de manera didáctica la diferencia entre electrónica analógica y digital. Los componentes electrónicos se clasifican según su función y se desarrollan habilidades para su identificación y uso.
+
+![](img/20190704_112521.jpg)
+
+Se realiza por equipos y desde cero un proyecto. Para que sea más divertido, se limita el tiempo para que acaben varias tareas.
+
+![](img/IMG_20190703_092152.jpg)
+
+Los equipos acumulan mayor cantidad de puntos según calidad de diseño y agilidad.
 
 ### Programación (2 clases):
 Para que los alumnos comprendan los conceptos básicos de programación, se comienza a hacer preguntas con referencias a los videojuegos (las funciones que realiza el jugador, cuando mueve un personaje en distintas direcciones, agarra un objeto, lo suelta...etc.).
 
-Luego con juegos de roles entre los alumnos se enseñan conceptos como funciones, condicionales y ciclos. Se continúa con materias que le permiten a los alumnos desarrollar un videojuego sencillo usando herramientas apropiadas para usuarios de estas edades con conocimientos mínimos de estos temas.
+![](img/20190816_112120.png)
+
+Luego con juegos de roles entre los alumnos se enseñan conceptos como funciones, condicionales y ciclos. 
+
+![](img/20190816_100335.png)
+
+Se continúa con materias que le permiten a los alumnos desarrollar un videojuego sencillo usando herramientas apropiadas para usuarios de estas edades con conocimientos mínimos de estos temas.
+
+![](img/20191123_112349.jpg)
 
 ### Proyecto integrador (2 clases):
-Como ya se han cumplido las cuatro materias, se realiza un proyecto en que se integren. Se divide la fabricación, ensamblaje y programación de un robot de referencia en dos clases. En la primera tienen se arman los robots previamente impresos en 3D. En la segunda, los alumnos programan el comportamiento a través de interfaces habilitadas al efecto. El algoritmo debe resolver una situación problémica que se le presenta a los estudiantes como reto con puntos evaluativos definidos y medibles. Tanto el ensamblaje como la programación se realizan por equipos de forma competitiva. El equipo con mayor agilidad y destreza en el proceso obtiene mayor cantidad de puntos. Se proporcionan puntos adicionales de acuerdo a la cantidad de objetivos cumplidos en el reto.
+Como ya se han cumplido las cuatro materias, se realiza un proyecto en que se integren. Se divide la fabricación, ensamblaje y programación de un robot de referencia en dos clases.
+
+![](img/20190815_100335.png)
+
+En la primera tienen se arman los robots previamente impresos en 3D. En la segunda, los alumnos programan el comportamiento a través de interfaces habilitadas al efecto. El algoritmo debe resolver una situación problémica que se le presenta a los estudiantes como reto con puntos evaluativos definidos y medibles. Tanto el ensamblaje como la programación se realizan por equipos de forma competitiva. El equipo con mayor agilidad y destreza en el proceso obtiene mayor cantidad de puntos. Se proporcionan puntos adicionales de acuerdo a la cantidad de objetivos cumplidos en el reto.
+
+![](img/20191116_105537.jpg)
 
 En la última clase se premia al mejor equipo con souvenirs . Todos obtienen un certificado que les acredita haber completado el curso. Los alumnos con resultados relevantes entran en una rifa que se premia con un robot.
 
@@ -43,8 +83,18 @@ Los detalles de cada edición varían constantemente para lograr que los alumnos
 ### Fabricación Artesanal:
 Por equipos tienen que fabricar artesanalmente el cuerpo del robot de referencia a partir de plantillas de papel y utilizando materiales alternativos.
 
+![](img/20190807_122947.jpg)
+
 En esta clase, aprenden el uso de otras herramientas como Pistola de Silicona y el Dremel, además del uso correcto de cutter y tijeras. Esta actividad ilustra que las habilidades pueden ser provechosas incluso ante la barrera de adquisición de impresoras 3D.
+
+![](img/20191207_130256.jpg)
 
 El principal objetivo de este curso es que los alumnos aprendan divirtiéndose, tratando de impartir correctamente el contenido teórico mínimo indispensable para comprender lo que se hace en cada actividad práctica concebidas con enfoque competitivo.
 
+![](img/20191207_121254.jpg)
+
+![](img/20191207_114615.jpg)
+
 Actualmente se integran otras herramientas de aprendizaje en las diferentes asignaturas que son impartidas, que en un futuro también pueden ser utilizadas en este proyecto.
+
+![](img/20191207_130102.jpg)
