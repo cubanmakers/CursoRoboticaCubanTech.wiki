@@ -14,6 +14,8 @@ En el curso se imparten materias agrupadas en cinco módulos:
 ### Diseño (2 clases):
 Introduce los conceptos básicos de diseño y dibujo en 2D y 3D. Se hace énfasis en aspectos de la educación laboral y en las vistas ortogonales e isométricas con actividades prácticas de representación de un robot de referencia. 
 
+![](img/20190805_113000.png)
+
 Posteriormente se enseñan habilidades de trabajo con herramientas de diseño 3D basadas en software libre, con el objetivo de diseñar las partes de un robot de referencia. Se motiva la creatividad indicando modificaciones al robot de base.
 
 ### Fabricación Digital (2 clases): 
