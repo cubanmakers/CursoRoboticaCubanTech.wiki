@@ -1,6 +1,6 @@
 # Curso de robótica CubanTech
 
-por Ariel Lima, Sandra Quintana, [Olemis Lang](https://linkedin.com/in/olemis), Marcos Antonio Maceo, Abel Bajuelos, Frank David, ... y los muchos otros colaboradores del [Grupo CubanTech](http://cuban.tech).
+por Ariel Lima, Sandra Quintana, [Olemis Lang](https://linkedin.com/in/olemis), Marcos Antonio Maceo, Frank David, ... y los muchos otros colaboradores del [Grupo CubanTech](http://cuban.tech).
 
 Este curso se ha concebido en una frecuencia de dos a tres horas por clase. En total se necesitan 40 horas de clase. El número de estudiantes por grupo debe estar entre 24 y 32 alumnos. Desde el principio se incentiva el trabajo en equipos para fomentar al mismo tiempo la colaboración al interior del equipo y la competitividad a través de un sistema de puntuación y premios.
 
