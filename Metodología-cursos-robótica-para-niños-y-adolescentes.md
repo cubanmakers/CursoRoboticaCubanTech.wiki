@@ -4,10 +4,34 @@ por Ariel Lima, Sandra Quintana, [Olemis Lang](https://linkedin.com/in/olemis), 
 
 Este curso se ha concebido en una frecuencia de dos a tres horas por clase. En total se necesitan 40 horas de clase. El número de estudiantes por grupo debe estar entre 24 y 32 alumnos. Desde el principio se incentiva el trabajo en equipos para fomentar al mismo tiempo la colaboración al interior del equipo y la competitividad a través de un sistema de puntuación y premios.
 
+## Metodología del curso
+
 La metodología y plan de clases varía para dos grupos de edades
 
 - Adolescentes entre 12 y 18 años
 - Niños entre 7 y 11 años
+
+### Objetivos metodológicos generales
+
+El curso hace fuerte hincapié en el uso de la programación por bloques. ¿Por qué la utilizamos para enseñar temas de diseño y electrónica en vez de un programa como #Photoshop o #GIMP?
+
+#CursoRoboticaCubanTech está orientado a satisfacer varios objetivos metodológicos del plan de clases:
+
+- Los estudiantes deben estar más concentrados en entender los conceptos de los temas que se están impartiendo que en aprenderse y encontrar los elementos de la interfaz de usuario del programa que se esta usando
+  * De esta manera pueden aprender más rápidamente a usar un nuevo programa que salga al mercado
+- Las herramientas debe ser muy intuitivas
+  * Todos los bloques son iguales y se conectan de la misma manera.
+- Se debe aprovechar al máximo el tiempo que se dedica en el aula a explicar los contenidos del tema de clase.
+  * Es por esto que se minimiza el número de paradigmas de interfaz de usuario utilizados a lo largo de los módulos del curso. Explicar cómo interactuar un software roba tiempo de clases.
+  * En todos los módulos se usan los bloques. Al entenderlos por primera vez, como el paradigma de bloques se usa una y otra vez, ya es intuitiva la interacción entre el estudiante y el medio de enseñanza aunque varíe el software que se utilice.
+- El curso debe desarrollar el pensamiento algorítmico y crear el hábito de abordar la solución de un problema respondiendo las siguientes interrogantes por ese orden
+  * **¿Por qué lo hago?**
+  * **¿Qué voy a hacer?**
+  * **¿Cómo lo hago?**
+  * La estructuración en bloques, basada en [geometría constructiva de sólidos](https://es.wikipedia.org/wiki/Geometr%C3%ADa_constructiva_de_s%C3%B3lidos) fomenta naturalmente la descomposición de las figuras complejas en otras más simples.
+  * El estudiante reflexiona sobre cómo obtener el resultado final a partir de figuras geométricas simples. En cada paso busca activamente la ransformación que le permite llegar de una forma obtenida a la siguiente deseada.
+
+![Geometría constructiva de sólidos](https://upload.wikimedia.org/wikipedia/commons/8/8b/Csg_tree.png)
 
 ## Módulos
 
