@@ -11,7 +11,7 @@ La metodología y plan de clases varía para dos grupos de edades
 - Adolescentes entre 12 y 18 años
 - Niños entre 7 y 11 años
 
-### Objetivos metodológicos generales
+### Objetivos metodológicos
 
 El curso hace fuerte hincapié en el uso de la programación por bloques. ¿Por qué la utilizamos para enseñar temas de diseño y electrónica en vez de un programa como #Photoshop o #GIMP?
 
@@ -19,6 +19,7 @@ El curso hace fuerte hincapié en el uso de la programación por bloques. ¿Por 
 
 - Los estudiantes deben estar más concentrados en entender los conceptos de los temas que se están impartiendo que en aprenderse y encontrar los elementos de la interfaz de usuario del programa que se esta usando
   * De esta manera pueden aprender más rápidamente a usar un nuevo programa que salga al mercado
+- Las actividades del curso deben potenciar o reforzar el aprendizaje de los contenidos de las demás materias del nivel de enseñanza en particular
 - Las herramientas debe ser muy intuitivas
   * Todos los bloques son iguales y se conectan de la misma manera.
 - Se debe aprovechar al máximo el tiempo que se dedica en el aula a explicar los contenidos del tema de clase.
@@ -49,6 +50,19 @@ Posteriormente se enseñan habilidades de trabajo con herramientas de diseño 3D
 Se motiva la creatividad indicando modificaciones al robot de base.
 
 ![](img/20190701_114959.jpg)
+
+#### Objetivos específicos del módulo de diseño
+
+- Crear o reforzar las habilidades de la lectura y entendimiento de los dibujos técnicos, e.g. mediante ejercicios consistentes en transformar los esquemas con cotas en los volúmenes correspondientes en 3D.
+- Hacer énfasis en las herramientas matemáticas para calcular desplazamientos, cliclos y vectores en el espacio euclideano.
+- Explicar las operaciones booleanas de conjuntos desde un punto de vista abstracto, reflejando que es un caso específico en los sólidos
+- Introducir transformaciones |R<sup>3</sup> &rArr; |R<sup>3</sup> más avanzadas e.g. la envoltura convexa
+
+![Dibujo tecnico de jarrón](https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/268263310_158854586468086_1133524546334260253_n.jpg?_nc_cat=106&ccb=1-5&_nc_sid=730e14&_nc_ohc=VT8rg8oSljgAX9zntK7&_nc_ht=scontent-mia3-1.xx&oh=00_AT_HPtDYPys_wNfdIYrkylOsqrVMfSIvDBxQSYOE_RMCaw&oe=61C26775)
+
+[![Bloques de Jairo](https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/268296895_159050626448482_4978894137592168453_n.png?_nc_cat=104&ccb=1-5&_nc_sid=730e14&_nc_ohc=peBu9ubY6PkAX_PSD9X&tn=yP-R3NoRcXFqZ-yf&_nc_ht=scontent-mia3-1.xx&oh=00_AT_czx7h5vDVmWRCTVgMjNVs1VpORTsYS8KD_7ZNy6L7Rw&oe=61C212BA)](https://www.facebook.com/Makercitos/posts/159050889781789)
+
+[![Jarrón de Amelia](https://scontent-mia3-2.xx.fbcdn.net/v/t39.30808-6/268462826_159049656448579_458445780339299905_n.jpg?_nc_cat=105&ccb=1-5&_nc_sid=730e14&_nc_ohc=UFqN3rH8CwsAX8EWIYo&_nc_ht=scontent-mia3-2.xx&oh=00_AT-6yMgWKb4rQgBfJBrBQPUQPX8A0HoD3wIR2rhEe_f6BA&oe=61C2C5B0)](https://www.facebook.com/Makercitos/posts/159050889781789)
 
 ### Fabricación Digital (2 clases): 
 Se necesitan los conceptos de diseño para comenzar esta materia, donde se muestra el principio de la fabricación digital.
