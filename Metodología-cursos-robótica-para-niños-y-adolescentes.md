@@ -54,6 +54,7 @@ Se motiva la creatividad indicando modificaciones al robot de base.
 #### Objetivos específicos del módulo de diseño
 
 - Crear o reforzar las habilidades de la lectura y entendimiento de los dibujos técnicos, e.g. mediante ejercicios consistentes en transformar los esquemas con cotas en los volúmenes correspondientes en 3D.
+- Desarrollar el pensamiento algorítmico basado en la [Geometría Constructiva de Sólidos](https://es.wikipedia.org/wiki/Geometr%C3%ADa_constructiva_de_s%C3%B3lidos)
 - Hacer énfasis en las herramientas matemáticas para calcular desplazamientos, cliclos y vectores en el espacio euclideano.
 - Explicar las operaciones booleanas de conjuntos desde un punto de vista abstracto, reflejando que es un caso específico en los sólidos
 - Introducir transformaciones |R<sup>3</sup> &rArr; |R<sup>3</sup> más avanzadas e.g. la envoltura convexa
